@@ -1654,9 +1654,16 @@
         "genrenm": "-"
     },
     {
-        "channelid": "C3554",
-        "channelnm": "너의 목소리가 보여",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3554_main_20261115163011.jpg",
+        "channelid": "C3547",
+        "channelnm": "김비서가 왜 그럴까",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3547_main_20261114140410.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3549",
+        "channelnm": "또 오해영",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3549_main_20261114204556.jpg",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1675,16 +1682,9 @@
         "genrenm": "-"
     },
     {
-        "channelid": "C3549",
-        "channelnm": "또 오해영",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3549_main_20261114204556.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3547",
-        "channelnm": "김비서가 왜 그럴까",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3547_main_20261114140410.jpg",
+        "channelid": "C3554",
+        "channelnm": "너의 목소리가 보여",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3554_main_20261115163011.jpg",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1696,16 +1696,9 @@
         "genrenm": "-"
     },
     {
-        "channelid": "J2803",
-        "channelnm": "Warner TV",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/J2803_logo_20261130143954.png",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3556",
-        "channelnm": "커플팰리스",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3556_main_20261115163645.jpg",
+        "channelid": "C3544",
+        "channelnm": "웨이브 필드캠 정주행",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3544_logo_20261015174932.png",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1713,20 +1706,6 @@
         "channelid": "S32",
         "channelnm": "KLPGA 하이라이트",
         "channelimg": "https://image.wavve.com/channel_mgmt/image/S32_logo_20261015175336.png",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3557",
-        "channelnm": "동네스타K",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3557_main_20261115163841.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3544",
-        "channelnm": "웨이브 필드캠 정주행",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3544_logo_20261015174932.png",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1748,6 +1727,27 @@
         "channelid": "C3555",
         "channelnm": "스트릿댄스 걸스 파이터",
         "channelimg": "https://image.wavve.com/channel_mgmt/image/C3555_main_20261115163351.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3556",
+        "channelnm": "커플팰리스",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3556_main_20261115163645.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3557",
+        "channelnm": "동네스타K",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3557_main_20261115163841.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "J2803",
+        "channelnm": "Warner TV",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/J2803_logo_20261130143954.png",
         "ott": "wavve",
         "genrenm": "-"
     }

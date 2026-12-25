@@ -1654,13 +1654,6 @@
         "genrenm": "-"
     },
     {
-        "channelid": "J3803",
-        "channelnm": "이혼숙려캠프",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3803_main_20261214202724.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
         "channelid": "C3554",
         "channelnm": "너의 목소리가 보여",
         "channelimg": "https://image.wavve.com/channel_mgmt/image/C3554_main_20261115163011.jpg",
@@ -1668,16 +1661,9 @@
         "genrenm": "-"
     },
     {
-        "channelid": "C3551",
-        "channelnm": "비밀의 숲",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3551_main_20261115162359.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3553",
-        "channelnm": "은밀한 감사",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3553_main_20261116172515.jpg",
+        "channelid": "J3803",
+        "channelnm": "이혼숙려캠프",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3803_main_20261214202724.jpg",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1689,9 +1675,9 @@
         "genrenm": "-"
     },
     {
-        "channelid": "C3549",
-        "channelnm": "또 오해영",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3549_main_20261114204556.jpg",
+        "channelid": "J3802",
+        "channelnm": "히든싱어",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3802_main_20261214202827.jpg",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1703,30 +1689,9 @@
         "genrenm": "-"
     },
     {
-        "channelid": "J3802",
-        "channelnm": "히든싱어",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3802_main_20261214202827.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3548",
-        "channelnm": "대한민국에서 건물주 되는 법",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3548_main_20261114141459.jpg",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "C3544",
-        "channelnm": "웨이브 필드캠 정주행",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3544_logo_20261015174932.png",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "S32",
-        "channelnm": "KLPGA 하이라이트",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/S32_logo_20261015175336.png",
+        "channelid": "C3551",
+        "channelnm": "비밀의 숲",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3551_main_20261115162359.jpg",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1738,9 +1703,58 @@
         "genrenm": "-"
     },
     {
+        "channelid": "S32",
+        "channelnm": "KLPGA 하이라이트",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/S32_logo_20261015175336.png",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3549",
+        "channelnm": "또 오해영",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3549_main_20261114204556.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "J3804",
+        "channelnm": "냉장고를 부탁해",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3804_main_20261209140354.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
         "channelid": "C3555",
         "channelnm": "스트릿댄스 걸스 파이터",
         "channelimg": "https://image.wavve.com/channel_mgmt/image/C3555_main_20261115163351.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3548",
+        "channelnm": "대한민국에서 건물주 되는 법",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3548_main_20261114141459.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "J2803",
+        "channelnm": "Warner TV",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/J2803_logo_20261130143954.png",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3553",
+        "channelnm": "은밀한 감사",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3553_main_20261116172515.jpg",
+        "ott": "wavve",
+        "genrenm": "-"
+    },
+    {
+        "channelid": "C3544",
+        "channelnm": "웨이브 필드캠 정주행",
+        "channelimg": "https://image.wavve.com/channel_mgmt/image/C3544_logo_20261015174932.png",
         "ott": "wavve",
         "genrenm": "-"
     },
@@ -1759,17 +1773,10 @@
         "genrenm": "-"
     },
     {
-        "channelid": "J2803",
-        "channelnm": "Warner TV",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/J2803_logo_20261130143954.png",
-        "ott": "wavve",
-        "genrenm": "-"
-    },
-    {
-        "channelid": "J3804",
-        "channelnm": "냉장고를 부탁해",
-        "channelimg": "https://image.wavve.com/channel_mgmt/image/J3804_main_20261209140354.jpg",
-        "ott": "wavve",
+        "channelid": "C52207",
+        "channelnm": "2026-2027 KCC 프로농구",
+        "channelimg": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260922/2332/C52207.png",
+        "ott": "tving",
         "genrenm": "-"
     }
 ]
